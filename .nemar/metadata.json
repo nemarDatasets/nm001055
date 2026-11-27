@@ -1,0 +1,96 @@
+{
+  "version": "2.0",
+  "pipeline_stage": "enriched",
+  "authors": {
+    "Original Dataset Authors (see SourceDatasets)": {}
+  },
+  "related_identifiers": [
+    {
+      "identifier": "10.60493/2zetz-24k45",
+      "identifier_type": "DOI",
+      "relation_type": "IsDerivedFrom"
+    },
+    {
+      "identifier": "10.1016/j.clinph.2026.2112451",
+      "identifier_type": "DOI",
+      "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "https://github.com/nemarDatasets/nm001055",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "https://nemar.org/dataset/nm001055",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    }
+  ],
+  "funding_references": [
+    {
+      "funder_name": "Volker-Homann Stiftung"
+    },
+    {
+      "funder_name": "PPP Allowance Health Holland / Dutch Brain Foundation (Dareplane)"
+    },
+    {
+      "funder_name": "DFG",
+      "award_number": "510112977",
+      "award_title": "Walter Benjamin Programme"
+    },
+    {
+      "funder_name": "PPP Allowance Health Holland / Dutch Brain Foundation",
+      "award_title": "Dareplane"
+    }
+  ],
+  "title": "EEG and ECoG dataset of Cortical evoked potentials from deep brain stimulation of the superolateral medial forebrain bundle: An exploratory study",
+  "license": "CC-BY-4.0",
+  "dataset_type": "raw",
+  "resource_type_general": "Dataset",
+  "modalities": [
+    "ieeg"
+  ],
+  "resource_type_specific": "iEEG Dataset",
+  "sizes": [
+    "3.42 GB (9 files)"
+  ],
+  "formats": [
+    ".json",
+    ".set",
+    ".tsv",
+    ".yml"
+  ],
+  "description": "This dataset contains intracranial EEG (ECoG) recordings of cortical evoked potentials elicited by single-pulse deep brain stimulation of the superolateral medial forebrain bundle (slMFB-DBS). Recordings are segmented into stimulation blocks separated by boundary events (discontinuities); segments outside the blocks are not included. Stimulation parameters for each block are provided as columns of events.tsv, and DBS pulses are marked as dbs_pulse and/or stimulator_trigger events. The data support an exploratory study of cortical responses to slMFB-DBS.",
+  "keywords": [
+    {
+      "term": "iEEG"
+    },
+    {
+      "term": "ECoG"
+    },
+    {
+      "term": "Deep Brain Stimulation",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D046690"
+    },
+    {
+      "term": "Evoked Potentials",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D005071"
+    },
+    {
+      "term": "Electrocorticography",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D004569"
+    },
+    {
+      "term": "Medial Forebrain Bundle",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D008487"
+    },
+    {
+      "term": "single-pulse stimulation"
+    }
+  ],
+  "source_hash": "a344fcb4c101f529164bdc2c8c3d54ff48a14e6d0a8874be66e75e6b6cde78ba"
+}
