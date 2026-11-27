@@ -1,0 +1,33 @@
+{
+  "PowerLineFrequency": 50,
+  "SoftwareFilters": "n/a",
+  "HardwareFilters": {
+    "BandpassFilter": {
+      "LowCutoff": "0.07 Hz",
+      "HighCutoff": "10 kHz"
+    }
+  },
+  "Manufacturer": "Alpha Omega",
+  "ManufacturersModelName": "Neuro Omega",
+  "iEEGReference": "Mastoid R",
+  "iEEGPlacementScheme": "Epidural 4-contact strip over the left prefrontal cortex (mostly BA8), through the left DBS burr hole",
+  "iEEGElectrodeGroups": "ECoG: 4-contact epidural strip (Ad-Tech TS04R-SP10X-000)",
+  "TaskDescription": "Rest with gaze on a fixation cross while single bipolar slMFB-DBS pulses were delivered in blocks of ~90-120 s",
+  "Instructions": "Remain at rest and look at the fixation cross",
+  "TaskName": "slMFBDBSSinglePulse",
+  "InstitutionName": "University of Freiburg - Medical Center",
+  "InstitutionalDepartmentName": "Department of Stereotactic and Functional Neurosurgery",
+  "InstitutionAddress": "Breisacher Strasse 64, 79106 Freiburg, Germany",
+  "EEGChannelCount": 0,
+  "MiscChannelCount": 4,
+  "EOGChannelCount": 2,
+  "RecordingType": "continuous",
+  "RecordingDuration": 1050,
+  "SamplingFrequency": 22000,
+  "iEEGGround": "Earlobe R",
+  "ECOGChannelCount": 4,
+  "ElectrodeManufacturer": "Ad-Tech Medical Instruments",
+  "ElectrodeManufacturersModelName": "TS04R-SP10X-000",
+  "ElectricalStimulation": true,
+  "ElectricalStimulationParameters": "Bipolar, symmetric biphasic single pulses (first phase negative) delivered via the slMFB-DBS leads (Boston Scientific Vercise Cartesia); per-block parameters in events.tsv"
+}

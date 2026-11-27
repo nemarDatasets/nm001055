@@ -1,0 +1,3 @@
+Cortical evoked potentials from single-pulse deep brain stimulation of the superolateral medial forebrain bundle (slMFB-DBS).
+
+Recordings were segmented into stimulation blocks; segments outside the blocks are not included and blocks are separated by boundary events (discontinuities). The stimulation parameters of each block are given as columns of events.tsv (see events.json). DBS pulses are marked as dbs_pulse and/or stimulator_trigger events.

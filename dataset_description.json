@@ -1,0 +1,37 @@
+{
+  "Authors": [
+    "Original Dataset Authors (see SourceDatasets)"
+  ],
+  "License": "CC-BY-4.0",
+  "ReferencesAndLinks": [
+    "Pereira et al. (2026), Clinical Neurophysiology, doi:10.1016/j.clinph.2026.2112451",
+    "https://freidata.uni-freiburg.de/doi/10.60493/2zetz-24k45",
+    "https://doi.org/10.1016/j.clinph.2026.2112451"
+  ],
+  "HowToAcknowledge": "Please cite Pereira et al. (2026).",
+  "Funding": [
+    "DFG Walter Benjamin Programme (510112977)",
+    "Volker-Homann Stiftung",
+    "PPP Allowance Health Holland / Dutch Brain Foundation (Dareplane)"
+  ],
+  "DatasetType": "raw",
+  "Name": "EEG and ECoG dataset of Cortical evoked potentials from deep brain stimulation of the superolateral medial forebrain bundle: An exploratory study",
+  "BIDSVersion": "1.8.0",
+  "HEDVersion": "8.1.0",
+  "GeneratedBy": [
+    {
+      "Name": "EEG-BIDS",
+      "Version": "10.5"
+    }
+  ],
+  "Version": "1.0.0",
+  "EthicsApprovals": [
+    "Patients provided informed consent in agreement with the ethics committee of the University of Freiburg − Medical Center (382/17 and 22–1041, respectively). (elsevier_xml:10.1016/j.clinph.2026.2112451)"
+  ],
+  "SourceDatasets": [
+    {
+      "URL": "https://freidata.uni-freiburg.de/doi/10.60493/2zetz-24k45",
+      "DOI": "doi:10.60493/2zetz-24k45"
+    }
+  ]
+}

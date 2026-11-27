@@ -1,0 +1,50 @@
+{
+  "sample": {
+    "LongName": "Sample",
+    "Description": "Event onset in samples (0-based) from the start of the recording"
+  },
+  "value": {
+    "LongName": "Event marker",
+    "Description": "Original event marker: Block N (block start), DBS (pulse), AOSTIM (stimulator trigger), boundary"
+  },
+  "trial_type": {
+    "LongName": "Event category",
+    "Description": "stimulation_block: start of a stimulation block (duration = block length); dbs_pulse: single DBS pulse; stimulator_trigger: stimulator trigger; boundary: discontinuity between blocks"
+  },
+  "block": {
+    "LongName": "Block number",
+    "Description": "Stimulation block the event belongs to"
+  },
+  "stim_side": {
+    "LongName": "Stimulated lead",
+    "Description": "L = left, R = right, LR = bilateral slMFB-DBS lead"
+  },
+  "stim_contacts": {
+    "LongName": "Stimulation contacts",
+    "Description": "DBS contacts used as stimulation (cathode) contacts; 1-8 left lead, 9-16 right lead"
+  },
+  "return_contacts": {
+    "LongName": "Return contacts",
+    "Description": "DBS contacts used as return (anode) contacts; 1-8 left lead, 9-16 right lead"
+  },
+  "amplitude_left": {
+    "LongName": "Amplitude left lead",
+    "Description": "Stimulation amplitude on the left lead",
+    "Units": "mA"
+  },
+  "amplitude_right": {
+    "LongName": "Amplitude right lead",
+    "Description": "Stimulation amplitude on the right lead",
+    "Units": "mA"
+  },
+  "frequency": {
+    "LongName": "Stimulation frequency",
+    "Description": "Single-pulse stimulation rate",
+    "Units": "Hz"
+  },
+  "pulse_width": {
+    "LongName": "Pulse width",
+    "Description": "Width of one phase of the symmetric biphasic pulse (first phase negative)",
+    "Units": "us"
+  }
+}

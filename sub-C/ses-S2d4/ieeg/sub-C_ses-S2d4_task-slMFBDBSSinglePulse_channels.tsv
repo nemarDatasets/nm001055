@@ -1,0 +1,7 @@
+name	type	units	low_cutoff	high_cutoff
+ECoG01	ECOG	uV	n/a	n/a
+ECoG02	ECOG	uV	n/a	n/a
+ECoG03	ECOG	uV	n/a	n/a
+ECoG04	ECOG	uV	n/a	n/a
+EOG vertical	EOG	uV	n/a	n/a
+EOG horizontal	EOG	uV	n/a	n/a

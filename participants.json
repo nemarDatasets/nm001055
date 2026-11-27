@@ -1,0 +1,15 @@
+{
+  "sex": {
+    "LongName": "Sex",
+    "Description": "F = female, M = male"
+  },
+  "age": {
+    "LongName": "Age",
+    "Description": "Age at recordings",
+    "Units": "years"
+  },
+  "disorder": {
+    "LongName": "Disorder",
+    "Description": "MDD = major depressive disorder, OCD = obsessive-compulsive disorder"
+  }
+}
