@@ -2,7 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "EEG and ECoG dataset of Cortical evoked potentials from deep brain stimulation of the superolateral medial forebrain bundle: An exploratory study",
-  "description": "This dataset contains simultaneous EEG and ECoG recordings of cortical evoked potentials elicited by single-pulse deep brain stimulation of the superolateral medial forebrain bundle (slMFB-DBS). Recordings are segmented into stimulation blocks separated by boundary events, with per-block stimulation parameters and DBS pulse markers provided in events.tsv. The data support an exploratory study of cortical responses to slMFB stimulation.",
+  "description": "This dataset contains epidural electrocorticography (ECoG) recordings with simultaneous electrooculography from four patients receiving single-pulse deep brain stimulation of the superolateral medial forebrain bundle (slMFB), a target used for treatment-resistant depression and obsessive-compulsive disorder. Recordings were segmented into stimulation blocks, with stimulation parameters and DBS pulse markers provided in events.tsv. The dataset supports mapping of cortical evoked responses to slMFB-DBS. It covers the ECoG part of the source release only.",
+  "methods_description": "Epidural ECoG (4 channels) and EOG (2 channels) were recorded at 22 kHz in 8 sessions across 4 participants during single-pulse slMFB-DBS. Recordings were segmented into stimulation blocks separated by boundary events. Electrode positions are given in MNI152NLin2009cAsym space. Data are stored in EEGLAB .set format.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -30,10 +31,10 @@
   },
   "keywords": [
     {
-      "term": "EEG"
+      "term": "ECoG"
     },
     {
-      "term": "ECoG"
+      "term": "EEG"
     },
     {
       "term": "Deep Brain Stimulation",
@@ -49,7 +50,9 @@
       "term": "medial forebrain bundle"
     },
     {
-      "term": "single-pulse stimulation"
+      "term": "Depressive Disorder, Major",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D003865"
     }
   ],
   "related_identifiers": [
@@ -105,6 +108,5 @@
     ".tsv",
     ".yml"
   ],
-  "methods_description": "Recordings were segmented into stimulation blocks, and segments outside the blocks were excluded. Blocks are separated by boundary events (discontinuities). Stimulation parameters for each block are given as columns in events.tsv, and DBS pulses are marked as dbs_pulse and/or stimulator_trigger events.",
-  "source_hash": "4a61bf1ae4706d67e3141346dda7c5b97a000ae8d3902e7b3b53a45b9262e2fb"
+  "source_hash": "8c006f52d16dd4f51ddb9a39cbaadd96a380e7fc2285b661fc3b615ba9e2f479"
 }
