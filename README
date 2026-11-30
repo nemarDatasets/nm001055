@@ -1,3 +1,12 @@
+# EEG and ECoG dataset of Cortical evoked potentials from deep brain stimulation of the superolateral medial forebrain bundle: An exploratory study
+
 Cortical evoked potentials from single-pulse deep brain stimulation of the superolateral medial forebrain bundle (slMFB-DBS).
 
 Recordings were segmented into stimulation blocks; segments outside the blocks are not included and blocks are separated by boundary events (discontinuities). The stimulation parameters of each block are given as columns of events.tsv (see events.json). DBS pulses are marked as dbs_pulse and/or stimulator_trigger events.
+
+## Overview
+
+- Study (Pereira et al. 2026, Clinical Neurophysiology, doi:10.1016/j.clinph.2026.2112451): cortical responses to single pulses of deep brain stimulation of the superolateral medial forebrain bundle (slMFB-DBS), a target used for treatment-resistant depression and obsessive-compulsive disorder. The paper maps the responses in 7 patients with epidural electrocorticography (ECoG, 4 patients) or high-density EEG (3 patients) over 11 sessions, with simultaneous electrooculography (EOG).
+- Source release: FreiData doi:10.60493/2zetz-24k45, version v1 (2026-11-02), CC BY 4.0, two archives: bids_ecog.7z (ECoG part) and bids_eeg.7z (EEG part).
+- This copy: the ECoG part only. 4 participants (sub-A to sub-D), 8 sessions (sub-A 1, sub-B 2, sub-C 2, sub-D 3), one recording per session (EEGLAB .set, 22 kHz, 4 ECoG and 2 EOG channels), task slMFBDBSSinglePulse, with electrode positions in MNI152NLin2009cAsym (mm). The EEG part of the release is not included.
+- Cohort (aggregate, participants.tsv): 4 participants, all female, aged 37-69 years, diagnosis major depressive disorder.
