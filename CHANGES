@@ -1,3 +1,6 @@
+1.0.2 2026-12-15
+  - Bumped version and updated CHANGES date to 2026-12-15.
+
 1.0.1 2026-11-30
   - README: title and overview added (study, source release FreiData v1, the ECoG part in this copy, aggregate cohort, file organisation).
   - No data file changed.
