@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "EEG and ECoG dataset of Cortical evoked potentials from deep brain stimulation of the superolateral medial forebrain bundle: An exploratory study",
-  "description": "This dataset contains epidural electrocorticography (ECoG) recordings with simultaneous electrooculography from four patients. The recordings capture cortical evoked potentials elicited by single-pulse deep brain stimulation of the superolateral medial forebrain bundle (slMFB), a target used for treatment-resistant depression and obsessive-compulsive disorder. Data are segmented into stimulation blocks, with stimulation parameters given in the events files and electrode positions provided in MNI152NLin2009cAsym space. This copy contains only the ECoG part of the source release.",
-  "methods_description": "Epidural ECoG (4 channels) and EOG (2 channels) were recorded at 22 kHz across 8 sessions in 4 patients with major depressive disorder during single-pulse slMFB-DBS. Recordings were segmented into stimulation blocks separated by boundary events. DBS pulses are marked as dbs_pulse and/or stimulator_trigger events, and stimulation parameters for each block are given as columns in events.tsv.",
+  "description": "This dataset contains electrocorticography (ECoG) recordings of cortical evoked potentials elicited by single-pulse deep brain stimulation of the superolateral medial forebrain bundle (slMFB-DBS). It includes four female participants with major depressive disorder across eight sessions. Recordings were segmented into stimulation blocks, with stimulation parameters and DBS pulse markers provided in the events files, and electrode positions given in MNI152NLin2009cAsym space.",
+  "methods_description": "Continuous recordings were sampled at 22000 Hz with four ECoG channels and two EOG channels (vertical and horizontal). Recordings were segmented into stimulation blocks separated by boundary events. DBS pulses are marked as dbs_pulse and/or stimulator_trigger events. Electrode coordinates are in MNI152NLin2009cAsym space (mm).",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -31,14 +31,12 @@
   },
   "keywords": [
     {
+      "term": "ECoG"
+    },
+    {
       "term": "Deep Brain Stimulation",
       "subject_scheme": "MeSH",
       "value_uri": "http://id.nlm.nih.gov/mesh/D046690"
-    },
-    {
-      "term": "Electrocorticography",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D000069280"
     },
     {
       "term": "Evoked Potentials",
@@ -46,19 +44,15 @@
       "value_uri": "http://id.nlm.nih.gov/mesh/D005071"
     },
     {
-      "term": "Major Depressive Disorder",
-      "subject_scheme": "MeSH",
-      "scheme_uri": "https://id.nlm.nih.gov/mesh/",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D003865"
-    },
-    {
       "term": "medial forebrain bundle"
     },
     {
-      "term": "ECoG"
+      "term": "Major Depressive Disorder"
     },
     {
-      "term": "EEG"
+      "term": "Electrocorticography",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D000069280"
     }
   ],
   "related_identifiers": [
@@ -114,5 +108,5 @@
     ".tsv",
     ".yml"
   ],
-  "source_hash": "2fc995b543d5f6dbfd549ec421dbfbc04caead6ec0c07fe8f85c37cb414b569a"
+  "source_hash": "336e112ad14fcbbd9fad3457877fe8b7aafcbc5fb4b63abd58c281c343f7bc37"
 }
