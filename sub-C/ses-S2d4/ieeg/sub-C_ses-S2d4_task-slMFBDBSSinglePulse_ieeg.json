@@ -19,7 +19,7 @@
   "InstitutionalDepartmentName": "Department of Stereotactic and Functional Neurosurgery",
   "InstitutionAddress": "Breisacher Strasse 64, 79106 Freiburg, Germany",
   "EEGChannelCount": 0,
-  "MiscChannelCount": 4,
+  "MiscChannelCount": 0,
   "EOGChannelCount": 2,
   "RecordingType": "continuous",
   "RecordingDuration": 703.73054545454545,

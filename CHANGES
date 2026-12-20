@@ -1,5 +1,7 @@
-1.0.2 2026-12-15
-  - Bumped version and updated CHANGES date to 2026-12-15.
+1.0.2 2026-12-20
+  - Corrected all eight ECoG sidecars to report the six channels present in each channels.tsv (4 ECoG, 2 EOG, 0 Misc).
+  - Added privacy-screened session scans tables with acquisition times recorded as n/a.
+  - Expanded README recording inventory and directory layout; added the official NEMAR license.
 
 1.0.1 2026-11-30
   - README: title and overview added (study, source release FreiData v1, the ECoG part in this copy, aggregate cohort, file organisation).
