@@ -41,6 +41,11 @@ task-slMFBDBSSinglePulse_events.json
 CHANGES
 LICENSE
 README
+derivatives/neuralreport/
+  summary.json
+  report.html
+  README.md
+  dataset_description.json
 sub-01/ses-S1d3/
   sub-01_ses-S1d3_scans.tsv
   ieeg/sub-01_ses-S1d3_task-slMFBDBSSinglePulse_ieeg.set

@@ -1,5 +1,8 @@
+1.0.4	2026-12-21
+	- Generated NeuralReport QC derivative and cleaned changelog wording.
+
 1.0.3	2026-12-21
-	- Renamed sub-A..D to sub-01..04, scrubbed workstation paths in HDF5 .set headers, reconciled 6-channel ECoG+EOG counts (0 misc) across sidecars and README, pinned SourceDatasets Version, synced authors, and restored official LICENSE.
+	- Standardized participant identifiers to sub-01..sub-04, scrubbed workstation paths in HDF5 .set headers, reconciled 6-channel ECoG+EOG counts (0 misc) across sidecars and README, pinned SourceDatasets Version, synced authors, and restored official LICENSE.
 
 1.0.2 2026-12-20
   - Corrected all eight ECoG sidecars to report the six channels present in each channels.tsv (4 ECoG, 2 EOG, 0 Misc).
