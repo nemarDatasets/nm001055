@@ -25,14 +25,15 @@
       "Version": "10.5"
     }
   ],
-  "Version": "1.0.2",
+  "Version": "1.0.3",
   "EthicsApprovals": [
     "Patients provided informed consent in agreement with the ethics committee of the University of Freiburg \u2212 Medical Center (382/17 and 22\u20131041, respectively). (elsevier_xml:10.1016/j.clinph.2026.2112451)"
   ],
   "SourceDatasets": [
     {
       "URL": "https://freidata.uni-freiburg.de/doi/10.60493/2zetz-24k45",
-      "DOI": "doi:10.60493/2zetz-24k45"
+      "DOI": "doi:10.60493/2zetz-24k45",
+      "Version": "1.0"
     }
   ]
 }
