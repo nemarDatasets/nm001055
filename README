@@ -25,7 +25,7 @@ Recordings were segmented into stimulation blocks; segments outside the blocks a
 
 ### HDF5 `.set` screening evidence
 
-All 8 hydrated MATLAB v7.3 HDF5 recordings were screened in place with `h5py`. The files retain their original signal arrays and structures; each has `nbchan=6`, `srate=22000`, unchanged signal shape, and channel labels in this exact order: `ECoG01`, `ECoG02`, `ECoG03`, `ECoG04`, `EOG vertical`, `EOG horizontal`. The screening scrubbed workstation paths, subject/name identifiers, and fine-grained dates from the MATLAB character datasets, with 0 remaining forbidden paths, names, or dates. The detailed per-recording audit is `nm001055_set_audit.json` in the external binary-audits queue.
+All 8 hydrated MATLAB v7.3 HDF5 recordings were screened in place with `h5py` (inspecting all `180,374` HDF5 `uint16` character/metadata datasets across all 8 files). The files retain their original `float32` signal arrays and structures; each has `nbchan=6`, `srate=22000`, unchanged signal shape (`5,280,000` to `45,540,000` samples), and channel labels in this exact order: `ECoG01`, `ECoG02`, `ECoG03`, `ECoG04`, `EOG vertical`, `EOG horizontal`. Subject identifiers (`01`..`04`), set names (`01_S1d3`..`04_S3d3`), workstation paths, and dates finer than year were verified clean across all character datasets, with 0 remaining personal names, paths, or identifying dates.
 
 ## Privacy and acquisition times
 

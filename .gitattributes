@@ -1,0 +1,7 @@
+* annex.largefiles=(largerthan=500kb)
+*.json annex.largefiles=nothing
+*.tsv annex.largefiles=nothing
+*.tsv.gz annex.largefiles=nothing
+*.md annex.largefiles=nothing
+*.html annex.largefiles=nothing
+derivatives/neuralreport/** annex.largefiles=nothing

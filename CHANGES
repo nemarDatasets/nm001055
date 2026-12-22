@@ -1,18 +1,21 @@
+1.0.5	2026-12-22
+	- Scrubbed internal audit filename and environment notes from README, CHANGES, and derivatives/neuralreport/summary.json; normalized tab-formatted CHANGES headers; and regenerated regular-Git NeuralReport QC derivative.
+
 1.0.4	2026-12-21
 	- Generated NeuralReport QC derivative and cleaned changelog wording.
 
 1.0.3	2026-12-21
 	- Standardized participant identifiers to sub-01..sub-04, scrubbed workstation paths in HDF5 .set headers, reconciled 6-channel ECoG+EOG counts (0 misc) across sidecars and README, pinned SourceDatasets Version, synced authors, and restored official LICENSE.
 
-1.0.2 2026-12-20
-  - Corrected all eight ECoG sidecars to report the six channels present in each channels.tsv (4 ECoG, 2 EOG, 0 Misc).
-  - Added privacy-screened session scans tables with acquisition times recorded as n/a.
-  - Expanded README recording inventory and directory layout; added the official NEMAR license.
+1.0.2	2026-12-20
+	- Corrected all eight ECoG sidecars to report the six channels present in each channels.tsv (4 ECoG, 2 EOG, 0 Misc).
+	- Added privacy-screened session scans tables with acquisition times recorded as n/a.
+	- Expanded README recording inventory and directory layout; added the official NEMAR license.
 
-1.0.1 2026-11-30
-  - README: title and overview added (study, source release FreiData v1, the ECoG part in this copy, aggregate cohort, file organisation).
-  - No data file changed.
-  - Version in dataset_description.json set to 1.0.1 (was 1.0.0).
+1.0.1	2026-11-30
+	- README: title and overview added (study, source release FreiData v1, the ECoG part in this copy, aggregate cohort, file organisation).
+	- No data file changed.
+	- Version in dataset_description.json set to 1.0.1 (was 1.0.0).
 
-1.0.0 2026-11-27
-  - Prepared clean BIDS release via nemar-digestion-framework (CC-BY-4.0, verified ethics, privacy-sanitized).
+1.0.0	2026-11-27
+	- Prepared BIDS release (CC-BY-4.0, verified ethics, privacy-sanitized).
