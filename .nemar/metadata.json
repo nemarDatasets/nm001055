@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "EEG and ECoG dataset of Cortical evoked potentials from deep brain stimulation of the superolateral medial forebrain bundle: An exploratory study",
-  "description": "This dataset contains ECoG recordings of cortical evoked potentials elicited by single-pulse deep brain stimulation of the superolateral medial forebrain bundle (slMFB-DBS) in four female patients with major depressive disorder. It comprises 8 sessions, each with a continuous recording of four ECoG channels and two EOG channels sampled at 22 kHz. Stimulation blocks, event markers, and electrode positions in MNI152NLin2009cAsym space are provided in BIDS format.",
-  "methods_description": "Recordings were acquired at 22000 Hz with four ECoG channels and two EOG channels (vertical and horizontal). They were segmented into stimulation blocks separated by boundary events. DBS pulses are marked as dbs_pulse and/or stimulator_trigger events, with stimulation parameters per block in events.tsv. Electrode positions are given in MNI152NLin2009cAsym coordinates in millimetres.",
+  "description": "This dataset contains electrocorticography (ECoG) recordings of cortical evoked potentials elicited by single-pulse deep brain stimulation of the superolateral medial forebrain bundle (slMFB-DBS) in four female patients with major depressive disorder. It comprises 8 sessions with four ECoG channels and two EOG channels sampled at 22 kHz, segmented into stimulation blocks with annotated DBS pulse events. Electrode positions are provided in MNI152NLin2009cAsym space. It is the ECoG part of an exploratory study on cortical responses to slMFB stimulation.",
+  "methods_description": "Continuous recordings were acquired at 22000 Hz with four ECoG channels and two EOG channels (vertical and horizontal) during single-pulse slMFB-DBS. Recordings were segmented into stimulation blocks separated by boundary events, with stimulation parameters and DBS pulse or stimulator trigger events in events.tsv. Electrode coordinates are given in MNI152NLin2009cAsym (mm).",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -100,7 +100,7 @@
     "ieeg"
   ],
   "sizes": [
-    "6.84 GB (18 files)"
+    "3.42 GB (9 files)"
   ],
   "formats": [
     ".html",
@@ -110,5 +110,5 @@
     ".tsv",
     ".yml"
   ],
-  "source_hash": "b23c85569032fd6dbd538187e653807cd514fee84767190b63264960459b7c95"
+  "source_hash": "6b75b5499d904da153024cb96d1d303963225738195db429abfb06814d3d4fc5"
 }
